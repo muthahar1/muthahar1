@@ -17,7 +17,7 @@
 
 <br>
 
-[  learning something and building something :| ]
+[  eating burgers maybe :| ]
 
 <br><br>
 
