@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**muthahar1/muthahar1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/dead.gif" width="150" />
+
+<br><br>
+
+# muthahar1
+
+*"𝖒𝖆𝖄 𝖙𝖍𝖊 𝖋𝖔𝖗𝖈𝖊 𝖇𝖊 𝖜𝖎𝖙𝖍 𝖄𝖔𝖚."*
+
+<br>
+
+---
+
+<br>
+
+[  learning something and building something :| ]
+
+<br><br>
+
+</div>
